@@ -1,0 +1,50 @@
+topics:
+  - key: "nvidia"
+    labels:
+      zh: "英伟达"
+      en: "NVIDIA"
+    aliases:
+      - "英伟达"
+      - "NVIDIA"
+      - "Nvda"
+      - "NVDA"
+    type: "company"
+    sectors:
+      - "semiconductor"
+      - "ai"
+    priority: 10
+    enabled: true
+    match:
+      mode: "substring"
+      case_sensitive: false
+    weights:
+      type_weight: 1.2
+    sources:
+      include: []
+      exclude: []
+
+  - key: "tsmc"
+    labels:
+      zh: "台积电"
+      en: "TSMC"
+    aliases:
+      - "台积电"
+      - "TSMC"
+      - "2330"
+    type: "company"
+    sectors:
+      - "semiconductor"
+    priority: 9
+    enabled: true
+    match:
+      mode: "substring"
+      case_sensitive: false
+    weights: {}
+    sources:
+      include: []
+      exclude: []
+
+watchlists:
+  semicon_core:
+    - "nvidia"
+    - "tsmc"

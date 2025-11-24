@@ -1,0 +1,25 @@
+# RSS 示例配置：用于 RssSearchProvider 搜索
+# 站点域名为 key，对应的 RSS/Feed 列表为 value
+rss_feeds:
+  # Reuters 源在当前网络环境经常 401/502，暂时保留备查（可能需要代理才能访问）
+  reuters.com:
+    - "https://rsshub.app/reuters/world"
+    - "https://rsshub.app/reuters/technology"
+  # Bloomberg（使用 RSSHub 汇聚）
+  bloomberg.com:
+    - "https://rsshub.app/bloomberg"
+  # Financial Times（FT），使用 RSSHub 汇总英文/中文热点
+  www.ft.com:
+    - "https://rsshub.app/ft/english"
+    - "https://rsshub.app/ft/chinese/hotstoryby7day"
+  # TechCrunch 官方 RSS（公开可访问）
+  techcrunch.com:
+    - "https://techcrunch.com/feed/"
+  # Ars Technica 官方 RSS（公开可访问）
+  arstechnica.com:
+    - "https://feeds.arstechnica.com/arstechnica/index"
+  # The Verge 官方 RSS（公开可访问）
+  theverge.com:
+    - "https://www.theverge.com/rss/index.xml"
+# 抓取 RSS 源的请求超时时间（秒）
+rss_timeout: 10.0

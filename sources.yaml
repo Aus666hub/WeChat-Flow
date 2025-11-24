@@ -1,0 +1,82 @@
+version: 1
+group_qps:
+  fast: 0.2
+  depth: 0.2
+domain_qps:
+  bloomberg.com: 0.1
+  ft.com: 0.1
+defaults:
+  hours: 12
+  per_source_limit: 50
+  max_total: 200
+group_weight:
+  fast: 1.0
+  search: 0.9
+  company: 0.7
+  depth: 0.6
+sources:
+  - name: 36kr
+    type: rss
+    url: https://36kr.com/feed
+    group: fast
+    authority: 0.85
+  - name: reuters_world
+    type: rss
+    url: https://www.reuters.com/world/rss
+    group: fast
+    authority: 0.95
+  - name: reuters_tech
+    type: rss
+    url: https://www.reuters.com/technology/rss
+    group: fast
+    authority: 0.95
+  - name: ifanr
+    type: rss
+    url: https://www.ifanr.com/feed
+    group: depth
+    authority: 0.8
+  - name: ithome
+    type: rss
+    url: https://www.ithome.com/rss/
+    group: fast
+    authority: 0.85
+  - name: tsmc_news
+    type: rss
+    url: https://www.tsmc.com/english/news/feeds/rss
+    group: company
+    authority: 0.95
+  - name: nvidia_newsroom
+    type: rss
+    url: https://nvidianews.nvidia.com/rss.xml
+    group: company
+    authority: 0.95
+  - name: newsapi
+    type: newsapi
+    endpoint: https://newsapi.org/v2/everything
+    group: search
+    authority: 0.8
+authority_by_domain:
+  reuters.com: 0.95
+  bloomberg.com: 0.95
+  wsj.com: 0.92
+  ft.com: 0.92
+  cnbc.com: 0.9
+  nikkei.com: 0.9
+  techcrunch.com: 0.85
+  theverge.com: 0.85
+  36kr.com: 0.85
+  ifanr.com: 0.8
+batches:
+  - name: batch1
+    sources:
+      - reuters.com
+      - techcrunch.com
+      - theverge.com
+      - wired.com
+  - name: batch2
+    sources:
+      - bloomberg.com
+      - ft.com
+      - news.google.com
+      - 36kr.com
+      - ifanr.com

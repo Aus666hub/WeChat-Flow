@@ -1,0 +1,9 @@
+default_sources: bloomberg.com,reuters.com,ft.com
+default_keywords: |
+  semiconductor HBM, compute GPU, AI consumer electronics, AI electric vehicle
+max_concurrency: 4
+qps: 0.5
+timeout: 30
+retry_max: 3
+retry_backoff_base: 1.6
+save_screenshot: false

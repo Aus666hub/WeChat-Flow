@@ -1,0 +1,14 @@
+firecrawl-py
+notion-client
+pydantic>=2
+pydantic-settings>=2
+tenacity>=8
+python-dateutil>=2.9
+PyYAML>=6
+requests>=2.31
+tqdm>=4.66
+beautifulsoup4>=4.12
+APScheduler>=3.10
+httpx>=0.26.0  # 发送 HTTP 请求
+trafilatura>=1.7.0  # 用于正文抽取的库
+feedparser>=6.0.0  # 用于解析 RSS/Atom feed

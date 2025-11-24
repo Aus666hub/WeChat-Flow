@@ -1,0 +1,28 @@
+# 通用忽略
+.DS_Store
+*.pyc
+__pycache__/
+*.pid
+
+# 环境与敏感信息
+.env
+newsgrab/.env
+
+# 运行时产物/缓存
+backups/
+newsgrab/logs/
+newsgrab/raw/
+newsgrab/tmp/
+tmp/
+newsgrab/__pycache__/
+weflow/__pycache__/
+
+# Python 构建/虚拟环境
+.venv/
+env/
+venv/
+*.egg-info/
+
+# 编辑器/工具配置
+.vscode/
+.idea/
